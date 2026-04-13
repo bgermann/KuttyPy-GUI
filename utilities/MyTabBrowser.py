@@ -1,5 +1,5 @@
-from PyQt5.QtGui import QKeySequence
-from PyQt5.QtWidgets import QTabWidget, QShortcut
+from qtpy.QtGui import QKeySequence
+from qtpy.QtWidgets import QTabWidget, QShortcut
 
 from utilities import Qt
 

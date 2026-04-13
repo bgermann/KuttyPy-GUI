@@ -6,3 +6,4 @@ mkdocs-table-reader-plugin
 mkdocs-exclude-search
 pillow
 cairosvg
+qtpy

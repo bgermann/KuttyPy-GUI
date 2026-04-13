@@ -7,7 +7,7 @@ import platform
 import socket
 import sys
 
-from PyQt5 import QtGui, QtCore, QtWidgets
+from qtpy import QtGui, QtCore, QtWidgets
 
 from utilities import syntax
 from utilities import texteditor
@@ -63,14 +63,14 @@ class QUIZROW(QtWidgets.QWidget, ui_quiz_row.Ui_Form):
 
 class AppWindow(QtWidgets.QMainWindow, layout.Ui_MainWindow):
     p = None
-    logThis = QtCore.pyqtSignal(str)
-    showStatusSignal = QtCore.pyqtSignal(str, bool)
-    serverSignal = QtCore.pyqtSignal(str,str)
-    removeSignal = QtCore.pyqtSignal(str)
-    imageSignal = QtCore.pyqtSignal(str,bytes)
-    memSig = QtCore.pyqtSignal(list)
-    logThisPlain = QtCore.pyqtSignal(bytes)
-    codeOutput = QtCore.pyqtSignal(str, str)
+    logThis = QtCore.Signal(str)
+    showStatusSignal = QtCore.Signal(str, bool)
+    serverSignal = QtCore.Signal(str,str)
+    removeSignal = QtCore.Signal(str)
+    imageSignal = QtCore.Signal(str,bytes)
+    memSig = QtCore.Signal(list)
+    logThisPlain = QtCore.Signal(bytes)
+    codeOutput = QtCore.Signal(str, str)
 
     def __init__(self, parent=None, **kwargs):
         super(AppWindow, self).__init__(parent)
@@ -548,7 +548,7 @@ class AppWindow(QtWidgets.QMainWindow, layout.Ui_MainWindow):
 
     ######## WINDOW EXPORT SVG
     def exportSvg(self):
-        from PyQt5 import QtSvg
+        from qtpy import QtSvg
         path, _filter = QtWidgets.QFileDialog.getSaveFileName(self, 'Save File', '~/')
         if path:
             generator = QtSvg.QSvgGenerator()

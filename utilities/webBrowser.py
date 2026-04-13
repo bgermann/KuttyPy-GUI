@@ -2,9 +2,9 @@
 print('importing webbrowser')
 import os,string,glob
 
-from PyQt5 import QtGui,QtCore,QtWidgets
-from PyQt5.QtWebEngineWidgets import QWebEngineView, QWebEnginePage
-from PyQt5 import QtWebEngineWidgets
+from qtpy import QtGui,QtCore,QtWidgets
+from qtpy.QtWebEngineWidgets import QWebEngineView, QWebEnginePage
+from qtpy import QtWebEngineWidgets
 
 
 

@@ -4,8 +4,8 @@ import numpy as np
 from flask import Flask, request, Blueprint, jsonify
 import logging
 from flask_cors import CORS
-from PyQt5.QtCore import QThread, pyqtSignal, QObject, QEventLoop
-from PyQt5.QtWidgets import QApplication
+from qtpy.QtCore import QThread, Signal, QObject, QEventLoop
+from qtpy.QtWidgets import QApplication
 
 # blueprint for socket comms parts of app
 from .compile_routes import main as main_blueprint, local_ip
@@ -49,7 +49,7 @@ class QuietRequestHandler(WSGIRequestHandler):
         pass  # Disable the logging
 
 class FlaskThread(QThread):
-	finished = pyqtSignal()
+	finished = Signal()
 	serverSignal = None
 	MPSlots= None
 

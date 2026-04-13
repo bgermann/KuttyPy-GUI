@@ -94,12 +94,12 @@ The user can switch back to the monitoring utility in a snap!
 A persistence of vision display made with C code! Write text in thin air using 8 LEDs on PORTB.
 
 ### Installing on Ubuntu
-+ sudo apt-get install python3 python3-pyqt5 python3-serial
++ sudo apt-get install python3 python3-qtpy python3-pyqt5 python3-serial
 ---
 + python3 KuttyPyGUI.py
 
 ### Installing on windows.
-+ This code can be run from source, provided python3 and pyqt5 are installed.
++ This code can be run from source, provided python3, qtpy, and a Qt backend (such as PyQt5) are installed.
 + [Download Bundled Installer](https://drive.google.com/uc?export=download&id=1giJuDNIql8X5oaIcOLFACXD05-hmkBAy)
 
 
